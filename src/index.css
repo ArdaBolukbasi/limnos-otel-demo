@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Design-specific font utilities */
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+.font-jakarta {
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+}
+.font-bodoni {
+  font-family: 'Bodoni Moda', Georgia, serif;
+}
+.font-manrope {
+  font-family: 'Manrope', -apple-system, sans-serif;
+}
+.font-fraunces {
+  font-family: 'Fraunces', Georgia, serif;
+}
+.font-dmsans {
+  font-family: 'DM Sans', -apple-system, sans-serif;
+}
+.font-space {
+  font-family: 'Space Grotesk', -apple-system, sans-serif;
+}
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+.font-instrument {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+/* Custom scrollbar hiding for carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Mediterranean arch clip mask */
+.arch-mask {
+  border-radius: 999px 999px 24px 24px;
+}
+
+/* Subtle film grain overlay */
+.bg-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Slow Ken Burns hero zoom */
+@keyframes kenburns {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.09); }
+}
+.animate-kenburns {
+  animation: kenburns 18s ease-out infinite alternate;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

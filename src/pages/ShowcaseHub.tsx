@@ -50,7 +50,7 @@ export const ShowcaseHub: React.FC<ShowcaseHubProps> = ({ onNavigate }) => {
             <img src={HOTEL_INFO.logo} alt="Limnos Otel" className="h-9 object-contain" />
             <div className="border-l border-white/15 pl-3">
               <p className="text-sm font-semibold tracking-wide">Limnos Otel Gökçeada</p>
-              <p className="text-[11px] text-white/50">Demo Tasarım Sunumu • 4 Farklı Konsept</p>
+              <p className="text-[11px] text-white/50">Demo Tasarım Sunumu • 7 Farklı Konsept</p>
             </div>
           </div>
 
@@ -66,10 +66,10 @@ export const ShowcaseHub: React.FC<ShowcaseHubProps> = ({ onNavigate }) => {
       <main className="relative z-10 max-w-7xl mx-auto px-5 md:px-10 py-14 md:py-20">
         <div className="max-w-3xl space-y-5 mb-14 md:mb-16">
           <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/25 text-amber-300 text-xs font-medium">
-            <Sparkles className="w-3.5 h-3.5" /> Birbirinden Tamamen Farklı 4 Canlı Otel Tasarımı
+            <Sparkles className="w-3.5 h-3.5" /> Birbirinden Tamamen Farklı 7 Canlı Otel Tasarımı (Yeni 05–07 Eklendi!)
           </span>
           <h1 className="font-cormorant text-4xl sm:text-6xl leading-[1.03] font-normal">
-            Aynı otel, dört farklı <em className="italic text-amber-300">dijital karakter.</em>
+            Aynı otel, yedi farklı <em className="italic text-amber-300">dijital karakter.</em>
           </h1>
           <p className="text-sm md:text-base text-white/65 leading-relaxed">
             Referans sitedeki gerçek Gökçeada Limnos Otel fotoğraflarıyla hazırlanan her konsept; kendi özgün tasarım diline, özel mobil arayüzüne, etkileşimli oda detaylarına ve uçtan uca 5 adımlı rezervasyon akışına sahiptir. Her tasarımı kendi bağımsız bağlantısından açabilir veya doğrudan mobil önizleme ile test edebilirsiniz.
@@ -77,7 +77,7 @@ export const ShowcaseHub: React.FC<ShowcaseHubProps> = ({ onNavigate }) => {
 
           <div className="flex flex-wrap gap-3 pt-2 text-xs text-white/75">
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
-              <Layers className="w-3.5 h-3.5 text-amber-300" /> 4 Bağımsız URL
+              <Layers className="w-3.5 h-3.5 text-amber-300" /> 7 Bağımsız URL
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
               <Smartphone className="w-3.5 h-3.5 text-amber-300" /> Özel Mobil Tasarım
@@ -184,10 +184,10 @@ export const ShowcaseHub: React.FC<ShowcaseHubProps> = ({ onNavigate }) => {
 
                   <button
                     onClick={() => setMobilePreview(design)}
-                    className="hidden sm:inline-flex px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-xs font-medium text-white items-center gap-1.5 transition cursor-pointer"
+                    className="inline-flex px-3.5 py-2 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/35 text-xs font-semibold text-amber-200 items-center gap-1.5 transition cursor-pointer"
                   >
                     <Smartphone className="w-3.5 h-3.5 text-amber-300" />
-                    Mobil Önizle
+                    Mobil Görünüm
                   </button>
                 </div>
 

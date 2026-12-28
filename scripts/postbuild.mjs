@@ -4,7 +4,7 @@ import path from 'node:path';
 const distDir = path.resolve(process.cwd(), 'dist');
 const indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
 
-const routes = ['atelier', 'nocturne', 'solis', 'archive'];
+const routes = ['atelier', 'nocturne', 'solis', 'archive', 'villa', 'khora', 'studio'];
 
 for (const route of routes) {
   const dir = path.join(distDir, route);

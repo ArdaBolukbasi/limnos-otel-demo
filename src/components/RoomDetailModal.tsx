@@ -69,6 +69,33 @@ const THEME_STYLES: Record<
     heading: 'font-instrument',
     radius: 'rounded-none',
   },
+  villa: {
+    panel: 'bg-[#F9F4EA] text-[#18352B] font-manrope',
+    muted: 'text-[#5D6B62]',
+    border: 'border-[#D9CEB8]',
+    pill: 'bg-[#EFE8D9] text-[#18352B] border border-[#D9CEB8]',
+    cta: 'bg-[#18352B] text-[#F9F4EA] hover:bg-[#A9844F]',
+    heading: 'font-cormorant',
+    radius: 'rounded-sm',
+  },
+  khora: {
+    panel: 'bg-[#EDE3D5] text-[#2B211A] font-jakarta',
+    muted: 'text-[#6D5B4E]',
+    border: 'border-[#D8C8B4]',
+    pill: 'bg-[#E3D5C3] text-[#2B211A]',
+    cta: 'bg-[#A84E2C] text-white hover:bg-[#2B211A]',
+    heading: 'font-fraunces',
+    radius: 'rounded-3xl',
+  },
+  studio: {
+    panel: 'bg-white text-[#0F1115] font-space',
+    muted: 'text-neutral-500',
+    border: 'border-neutral-200',
+    pill: 'bg-neutral-100 text-[#0F1115]',
+    cta: 'bg-[#0F1115] text-white hover:bg-[#0E6BA8]',
+    heading: 'font-cormorant',
+    radius: 'rounded-2xl',
+  },
 };
 
 export const RoomDetailModal: React.FC<RoomDetailModalProps> = ({

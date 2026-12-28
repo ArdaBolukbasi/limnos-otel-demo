@@ -4,6 +4,9 @@ import { AtelierDesign } from './designs/AtelierDesign';
 import { NocturneDesign } from './designs/NocturneDesign';
 import { SolisDesign } from './designs/SolisDesign';
 import { ArchiveDesign } from './designs/ArchiveDesign';
+import { VillaDesign } from './designs/VillaDesign';
+import { KhoraDesign } from './designs/KhoraDesign';
+import { StudioDesign } from './designs/StudioDesign';
 
 const BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
 
@@ -28,11 +31,14 @@ export function App() {
 
   useEffect(() => {
     const titles: Record<string, string> = {
-      '/': 'Limnos Otel Gökçeada — 4 Demo Tasarım Koleksiyonu',
+      '/': 'Limnos Otel Gökçeada — 7 Demo Tasarım Koleksiyonu',
       '/atelier': 'Atelier Limnos — Sessiz Lüks & Editoryal | Limnos Otel Gökçeada',
       '/nocturne': 'Limnos Nocturne — Sinematik Lüks | Limnos Otel Gökçeada',
       '/solis': 'Solis by Limnos — Güneşli Ege Resort | Limnos Otel Gökçeada',
       '/archive': 'Limnos Archive — Mimari Grid | Limnos Otel Gökçeada',
+      '/villa': 'Villa Limnos — Akdeniz Malikanesi & Gündüz/Gece | Limnos Otel Gökçeada',
+      '/khora': 'Khora Sanctuary — Biyofilik Sığınak & Karşılaştırma | Limnos Otel Gökçeada',
+      '/studio': 'Limnos Studio — Mekansal Uygulama & Kat Planı | Limnos Otel Gökçeada',
     };
     document.title = titles[route] || titles['/'];
   }, [route]);
@@ -56,6 +62,12 @@ export function App() {
       return <SolisDesign onNavigate={navigate} />;
     case '/archive':
       return <ArchiveDesign onNavigate={navigate} />;
+    case '/villa':
+      return <VillaDesign onNavigate={navigate} />;
+    case '/khora':
+      return <KhoraDesign onNavigate={navigate} />;
+    case '/studio':
+      return <StudioDesign onNavigate={navigate} />;
     default:
       return <ShowcaseHub onNavigate={navigate} />;
   }

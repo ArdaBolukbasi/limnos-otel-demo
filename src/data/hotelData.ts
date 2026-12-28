@@ -1,7 +1,14 @@
 const BASE = import.meta.env.BASE_URL || '/';
 export const img = (filename: string) => `${BASE}images/${filename}`;
 
-export type DesignTheme = 'atelier' | 'nocturne' | 'solis' | 'archive';
+export type DesignTheme =
+  | 'atelier'
+  | 'nocturne'
+  | 'solis'
+  | 'archive'
+  | 'villa'
+  | 'khora'
+  | 'studio';
 
 export interface Room {
   id: string;
@@ -385,6 +392,63 @@ export const DESIGNS: DesignMeta[] = [
       'Genişleyebilir mimari oda indeksi & plan verileri',
       'Sayfa içi anlık konaklama maliyet hesaplayıcı',
       'Yüksek kontrastlı İsviçre tipi checkout terminali',
+    ],
+  },
+  {
+    id: 'villa',
+    path: '/villa',
+    number: '05',
+    name: 'Villa Limnos',
+    tagline: 'Klasik Akdeniz Malikanesi • Gündüz/Gece & İnteraktif Harita',
+    styleLabel: 'Heritage Estate • Passalacqua / Belmond',
+    description:
+      'Selvi yeşili ve parşömen zarafeti; sürüklenebilir Gündüz↔Gece mimari karşılaştırma slider’ı, tıklanabilir Gökçeada keşif haritası ve canlı fiyatlı takvim.',
+    heroImage: img('p14.jpg'),
+    palette: ['#F9F4EA', '#18352B', '#A9844F', '#DAE7EC'],
+    fonts: 'Cormorant Garamond + Bodoni Moda + Manrope',
+    highlights: [
+      'Sürüklenebilir Gündüz ↔ Gece otel atmosfer slider’ı',
+      'Tıklanabilir pinli interaktif Gökçeada keşif haritası',
+      'Her günde gecelik fiyat gösteren canlı takvim',
+      'Selvi yeşili malikane rezervasyon & mobil dock',
+    ],
+  },
+  {
+    id: 'khora',
+    path: '/khora',
+    number: '06',
+    name: 'Khora Sanctuary',
+    tagline: 'Biyofilik Toprak Sığınak • Rota Eşleştirici & Oda Karşılaştırma',
+    styleLabel: 'Biophilic Sanctuary • Habitas / Scorpios',
+    description:
+      'Pişmiş toprak ve traverten dokular, ruh haline göre 3 günlük tatil & süit öneren concierge, Booking/OTA fiyat kıyaslama ve yan yana oda karşılaştırma matrisi.',
+    heroImage: img('hero-4.jpg'),
+    palette: ['#EDE3D5', '#2B211A', '#A84E2C', '#5D6B54'],
+    fonts: 'Fraunces + Instrument Serif + Plus Jakarta Sans',
+    highlights: [
+      'Ruh haline göre süit + 3 günlük Gökçeada rota eşleştirici',
+      'Direkt vs OTA şeffaf fiyat & vergi dahil geçişi',
+      'Favori listesi ve yan yana 3 oda karşılaştırma matrisi',
+      'Toprak tonlu mobil story akışı & alt çekmece',
+    ],
+  },
+  {
+    id: 'studio',
+    path: '/studio',
+    number: '07',
+    name: 'Limnos Studio',
+    tagline: 'Mekansal Uygulama Arayüzü • Kat Planı & Esnek Fiyat Matrisi',
+    styleLabel: 'Spatial App-First • Awwwards SOTD / Luxe OS',
+    description:
+      'Klasik dikey site yerine sol sabit navigasyonlu mekansal uygulama deneyimi; her odada SVG mimari kat planı, ±3 gün en ucuz tarih matrisi ve interaktif harita.',
+    heroImage: img('p03.jpg'),
+    palette: ['#F7F7F5', '#0F1115', '#0E6BA8', '#E5E2D9'],
+    fonts: 'Space Grotesk + Cormorant Garamond + JetBrains Mono',
+    highlights: [
+      'Sabit sol navigasyonlu mekansal masaüstü uygulama düzeni',
+      'Odalar arası fotoğraf + balkon + mimari SVG kat planı geçişi',
+      '±3 gün esnek tarih & en avantajlı fiyat matrisi',
+      'iOS uygulama hissiyatlı dokunmatik mobil arayüz',
     ],
   },
 ];
